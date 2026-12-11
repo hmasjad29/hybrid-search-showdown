@@ -1,0 +1,6 @@
+streamlit>=1.50
+pandas
+numpy
+bm25s
+PyStemmer
+sentence-transformers

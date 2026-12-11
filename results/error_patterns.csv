@@ -1,0 +1,156 @@
+dataset,query_id,pattern
+SciFact,1019,lexical distractor
+SciFact,1088,lexical distractor
+SciFact,1099,label issue
+SciFact,1121,lexical distractor
+SciFact,1132,lexical distractor
+SciFact,1245,vocabulary mismatch
+SciFact,127,lexical distractor
+SciFact,1272,vocabulary mismatch
+SciFact,1274,lexical distractor
+SciFact,1278,vocabulary mismatch
+SciFact,1279,vocabulary mismatch
+SciFact,1280,label issue
+SciFact,1303,vocabulary mismatch
+SciFact,1319,lexical distractor
+SciFact,133,lexical distractor
+SciFact,1370,lexical distractor
+SciFact,1379,lexical distractor
+SciFact,1382,vocabulary mismatch
+SciFact,1395,vocabulary mismatch
+SciFact,148,lexical distractor
+SciFact,179,vocabulary mismatch
+SciFact,183,lexical distractor
+SciFact,185,lexical distractor
+SciFact,212,vocabulary mismatch
+SciFact,213,label issue
+SciFact,232,lexical distractor
+SciFact,238,vocabulary mismatch
+SciFact,239,vocabulary mismatch
+SciFact,268,lexical distractor
+SciFact,269,lexical distractor
+SciFact,275,vocabulary mismatch
+SciFact,294,lexical distractor
+SciFact,324,vocabulary mismatch
+SciFact,343,lexical distractor
+SciFact,36,label issue
+SciFact,385,label issue
+SciFact,388,vocabulary mismatch
+SciFact,439,lexical distractor
+SciFact,440,lexical distractor
+SciFact,475,vocabulary mismatch
+SciFact,478,lexical distractor
+SciFact,514,vocabulary mismatch
+SciFact,54,lexical distractor
+SciFact,540,lexical distractor
+SciFact,544,vocabulary mismatch
+SciFact,551,lexical distractor
+SciFact,554,lexical distractor
+SciFact,577,vocabulary mismatch
+SciFact,587,lexical distractor
+SciFact,619,vocabulary mismatch
+SciFact,628,lexical distractor
+SciFact,636,vocabulary mismatch
+SciFact,641,vocabulary mismatch
+SciFact,649,lexical distractor
+SciFact,715,vocabulary mismatch
+SciFact,718,lexical distractor
+SciFact,727,lexical distractor
+SciFact,728,lexical distractor
+SciFact,75,label issue
+SciFact,756,lexical distractor
+SciFact,768,label issue
+SciFact,783,lexical distractor
+SciFact,800,lexical distractor
+SciFact,873,lexical distractor
+SciFact,887,vocabulary mismatch
+SciFact,956,lexical distractor
+SciFact,967,vocabulary mismatch
+SciFact,971,label issue
+SciFact,1024,topical drift
+SciFact,1041,topical drift
+SciFact,1179,rare exact term
+SciFact,1196,label issue
+SciFact,1197,label issue
+SciFact,128,label issue
+SciFact,1362,label issue
+SciFact,1363,label issue
+SciFact,198,rare exact term
+SciFact,261,topical drift
+SciFact,3,topical drift
+SciFact,312,label issue
+SciFact,314,topical drift
+SciFact,48,topical drift
+SciFact,517,label issue
+SciFact,527,topical drift
+SciFact,569,topical drift
+SciFact,597,topical drift
+SciFact,644,rare exact term
+SciFact,660,rare exact term
+SciFact,674,topical drift
+SciFact,691,rare exact term
+SciFact,70,rare exact term
+SciFact,743,rare exact term
+SciFact,785,rare exact term
+SciFact,830,topical drift
+SciFact,845,topical drift
+FiQA,10122,lexical distractor
+FiQA,10526,vocabulary mismatch
+FiQA,10558,lexical distractor
+FiQA,10645,lexical distractor
+FiQA,10674,agreement only
+FiQA,2010,lexical distractor
+FiQA,2183,agreement only
+FiQA,2348,agreement only
+FiQA,2416,vocabulary mismatch
+FiQA,2676,vocabulary mismatch
+FiQA,2923,lexical distractor
+FiQA,2994,agreement only
+FiQA,3530,vocabulary mismatch
+FiQA,3830,lexical distractor
+FiQA,3837,lexical distractor
+FiQA,3875,vocabulary mismatch
+FiQA,3934,lexical distractor
+FiQA,4102,agreement only
+FiQA,4233,agreement only
+FiQA,4804,vocabulary mismatch
+FiQA,4844,agreement only
+FiQA,5683,agreement only
+FiQA,5763,vocabulary mismatch
+FiQA,6867,lexical distractor
+FiQA,6907,vocabulary mismatch
+FiQA,7218,agreement only
+FiQA,8332,agreement only
+FiQA,9188,vocabulary mismatch
+FiQA,9565,agreement only
+FiQA,9979,agreement only
+FiQA,10639,label issue
+FiQA,10734,topical drift
+FiQA,10812,rare exact term
+FiQA,10994,topical drift
+FiQA,1310,topical drift
+FiQA,1812,topical drift
+FiQA,1832,topical drift
+FiQA,2407,label issue
+FiQA,2685,label issue
+FiQA,3177,topical drift
+FiQA,3357,topical drift
+FiQA,4306,topical drift
+FiQA,4312,topical drift
+FiQA,4335,rare exact term
+FiQA,4863,topical drift
+FiQA,515,topical drift
+FiQA,588,rare exact term
+FiQA,6875,label issue
+FiQA,7068,rare exact term
+FiQA,7109,topical drift
+FiQA,7329,topical drift
+FiQA,7529,topical drift
+FiQA,7803,rare exact term
+FiQA,7928,label issue
+FiQA,8351,topical drift
+FiQA,8874,topical drift
+FiQA,9329,rare exact term
+FiQA,9737,topical drift
+FiQA,9808,rare exact term
+FiQA,9961,label issue
